@@ -1,0 +1,9 @@
+# Create .gitignore file
+echo "node_modules/
+playwright-report/
+test-results/
+*.png
+*.webm
+.DS_Store
+all-links.json
+.env" > .gitignore
